@@ -1,4 +1,4 @@
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/c9a89d11-0d5e-498a-96fc-6f6ebf1983ce" /># Agile-Team-Project-Demo
+# Agile-Team-Project-Demo
 Mini Project for Agile Practical
 
 ##Project Description: This is a mini Project developed as part of the Agile Processes Practical.
